@@ -3,6 +3,6 @@
 
 기말 프로젝트 웹사이트 주소 : https://odaga-gil-flower.qnel2902.chatgpt.site
 
-운영자용 아이디 : psho1105@naver.com , 비밀번호 : 1234qwer!!
+운영자용 아이디 : psho1105@naver.com , 비밀번호 : qwer1234!!
 
-일반 사용자용 아이디 : psho1105@gmail.com , 비밀번호 : 1234qwer!!
+일반 사용자용 아이디 : psho1105@gmail.com , 비밀번호 : qwer1234!!
